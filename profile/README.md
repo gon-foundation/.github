@@ -56,7 +56,7 @@ not an independent audit.
 | Proofs of concept (simulated, test keys, not partnerships) | [allunity](https://github.com/gon-foundation/gravit-allunity-poc), [sygnum](https://github.com/gon-foundation/gravit-sygnum-poc), [dwf](https://github.com/gon-foundation/gravit-dwf-poc), [easymm](https://github.com/gon-foundation/gravit-easymm-poc) |
 | Research and experiments | [graviteron](https://github.com/gon-foundation/graviteron), [gravit-grover](https://github.com/gon-foundation/gravit-grover), [gravit-truth-consensus](https://github.com/gon-foundation/gravit-truth-consensus), [gravit-epistemic-verifier](https://github.com/gon-foundation/gravit-epistemic-verifier) |
 | Historical (kept, superseded) | [gravit-core](https://github.com/gon-foundation/gravit-core), [gravit-system](https://github.com/gon-foundation/gravit-system), [gravit-spec](https://github.com/gon-foundation/gravit-spec), [gravit-yumi-poc](https://github.com/gon-foundation/gravit-yumi-poc), [gravitnet-grok-poc](https://github.com/gon-foundation/gravitnet-grok-poc) |
-| Websites and docs | [gravit-world](https://github.com/gon-foundation/gravit-world) (gon.foundation), [gravit-docs](https://github.com/gon-foundation/gravit-docs) (docs.gravit.world) |
+| Websites and docs | [gravit-world](https://github.com/gon-foundation/gravit-world) (gon.foundation), [gravit-docs](https://github.com/gon-foundation/gravit-docs) (docs.gravitopennetwork.org) |
 
 Until 8 Nov 2026 the repositories were in the organisation `gravit-open-network-foundation`;
 they were transferred with full history, and old links redirect.
