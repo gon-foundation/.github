@@ -9,7 +9,7 @@ Network, docs and SDKs: [gravitopennetwork.org](https://gravitopennetwork.org/) 
 Hosted verifier: [gravitverifier.space](https://gravitverifier.space/)
 
 **Status (7 Dec 2026):** reference verifier v0.9.0; all published registry keys are test keys;
-the root key ceremony and mainnet are planned for December 2026
+the root key ceremony and mainnet are being prepared, and their dates will be announced
 ([status](https://gravitopennetwork.org/mainnet/)). No production deployment at a customer yet.
 Current figures: [STATUS.md](https://github.com/gon-foundation/verifier/blob/main/STATUS.md) (generated from the code).
 
