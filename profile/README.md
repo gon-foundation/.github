@@ -8,9 +8,10 @@ Swiss non-profit association (Verein), Zurich · Foundation: [gon.foundation](ht
 Network, docs and SDKs: [gravitopennetwork.org](https://gravitopennetwork.org/) ·
 Hosted verifier: [gravitverifier.space](https://gravitverifier.space/)
 
-**Status (27 Nov 2026):** reference verifier v0.7.0; all published registry keys are test keys;
+**Status (7 Dec 2026):** reference verifier v0.9.0; all published registry keys are test keys;
 the root key ceremony and mainnet are planned for December 2026
 ([status](https://gravitopennetwork.org/mainnet/)). No production deployment at a customer yet.
+Current figures: [STATUS.md](https://github.com/gon-foundation/verifier/blob/main/STATUS.md) (generated from the code).
 
 ## Reproduce our results
 
@@ -23,7 +24,7 @@ Every published number is computed by code and checked in CI.
 
 ## Specifications (IETF Internet-Drafts)
 
-- [draft-gravit-gevp-12](https://datatracker.ietf.org/doc/draft-gravit-gevp/12/): GEVP, the mechanism, how evidence is verified (built on SCITT, RFC 9943, and COSE Receipts, RFC 9942)
+- [draft-gravit-gevp-14](https://datatracker.ietf.org/doc/draft-gravit-gevp/14/): GEVP, the mechanism, how evidence is verified (built on SCITT, RFC 9943, and COSE Receipts, RFC 9942)
 - [draft-gravit-verifiable-epistemic-decision-00](https://datatracker.ietf.org/doc/draft-gravit-verifiable-epistemic-decision/00/): VEDS, the policy, what a verified decision must guarantee
 - [draft-gravit-graviteron-00](https://datatracker.ietf.org/doc/draft-gravit-graviteron/00/): the Graviteron, a unit for the weight of evidence in decibans (experimental)
 
@@ -36,6 +37,8 @@ Internet-Drafts are individual submissions; they are not endorsed by the IETF.
 | Release v0.7.0 (25 Oct 2026) | 54 |
 | Implementation status in GEVP-12 (2 Nov 2026) | 56 |
 | `verifier` main (27 Nov 2026) | 60 (3 canonical-JSON vectors proposed in PR #13) |
+| Release v0.8.0 (2 Dec 2026) | 60 |
+| Release v0.9.0 (7 Dec 2026), GEVP-14 | 60, unchanged; plus 4 re-evaluation vectors and 11 hybrid-signature vectors (experimental, GEVP-13) |
 
 Python reference and Rust port decide all of them identically, and 200,000,000 generated cases in two
 public runs, 10,000,000 of them repeated on a second machine
