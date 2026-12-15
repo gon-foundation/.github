@@ -8,7 +8,7 @@ Swiss non-profit association (Verein), Zurich · Foundation: [gon.foundation](ht
 Network, docs and SDKs: [gravitopennetwork.org](https://gravitopennetwork.org/) ·
 Hosted verifier: [gravitverifier.space](https://gravitverifier.space/)
 
-**Status (7 Dec 2026):** reference verifier v0.9.0; all published registry keys are test keys;
+**Status (16 Dec 2026):** reference verifier v0.9.1; all published registry keys are test keys;
 the root key ceremony and mainnet are being prepared, and their dates will be announced
 ([status](https://gravitopennetwork.org/mainnet/)). No production deployment at a customer yet.
 Current figures: [STATUS.md](https://github.com/gon-foundation/verifier/blob/main/STATUS.md) (generated from the code).
@@ -24,7 +24,7 @@ Every published number is computed by code and checked in CI.
 
 ## Specifications (IETF Internet-Drafts)
 
-- [draft-gravit-gevp-14](https://datatracker.ietf.org/doc/draft-gravit-gevp/14/): GEVP, the mechanism, how evidence is verified (built on SCITT, RFC 9943, and COSE Receipts, RFC 9942)
+- [draft-gravit-gevp-15](https://datatracker.ietf.org/doc/draft-gravit-gevp/15/): GEVP, the mechanism, how evidence is verified (built on SCITT, RFC 9943, and COSE Receipts, RFC 9942)
 - [draft-gravit-verifiable-epistemic-decision-00](https://datatracker.ietf.org/doc/draft-gravit-verifiable-epistemic-decision/00/): VEDS, the policy, what a verified decision must guarantee
 - [draft-gravit-graviteron-00](https://datatracker.ietf.org/doc/draft-gravit-graviteron/00/): the Graviteron, a unit for the weight of evidence in decibans (experimental)
 
@@ -39,6 +39,7 @@ Internet-Drafts are individual submissions; they are not endorsed by the IETF.
 | `verifier` main (27 Nov 2026) | 60 (3 canonical-JSON vectors proposed in PR #13) |
 | Release v0.8.0 (2 Dec 2026) | 60 |
 | Release v0.9.0 (7 Dec 2026), GEVP-14 | 60, unchanged; plus 4 re-evaluation vectors and 11 hybrid-signature vectors (experimental, GEVP-13) |
+| Release v0.9.1 (14 Dec 2026), GEVP-15, security fix [GHSA-8m5r-qjj5-7697](https://github.com/gon-foundation/verifier/security/advisories/GHSA-8m5r-qjj5-7697) | 65: 5 new `verifier_id` vectors; the 60 earlier ones byte-identical |
 
 Python reference and Rust port decide all of them identically, and 200,000,000 generated cases in two
 public runs, 10,000,000 of them repeated on a second machine
